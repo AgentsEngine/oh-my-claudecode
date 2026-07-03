@@ -1,6 +1,7 @@
 ---
 name: configure-notifications
 description: Configure notification integrations (Telegram, Discord, Slack) via natural language
+argument-hint: "[telegram|discord|slack] [setup|update|disable]"
 triggers:
   - "configure notifications"
   - "setup notifications"

@@ -2,6 +2,7 @@
 name: skillify
 aliases: [learner]
 description: Turn a repeatable workflow from the current session into a reusable OMC skill draft
+argument-hint: "[--from-session <id>] [skill name]"
 ---
 
 # Skillify

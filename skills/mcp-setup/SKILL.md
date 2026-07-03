@@ -1,6 +1,7 @@
 ---
 name: mcp-setup
 description: Configure popular MCP servers for enhanced agent capabilities
+argument-hint: "<server name> [add|remove|list|configure]"
 level: 2
 ---
 

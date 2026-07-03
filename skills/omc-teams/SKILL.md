@@ -1,6 +1,7 @@
 ---
 name: omc-teams
-description: CLI-team runtime for claude, codex, or gemini workers in tmux panes when you need process-based parallel execution
+description: "tmux-based CLI workers (claude/codex/gemini in separate panes). Distinct from team: omc-teams = process-isolated CLI workers visible in tmux; team = in-process agents via Claude Code native teams API."
+argument-hint: "[N:agent-type] <task description>"
 aliases: []
 level: 4
 ---

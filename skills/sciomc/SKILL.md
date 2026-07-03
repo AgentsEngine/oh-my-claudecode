@@ -1,6 +1,6 @@
 ---
 name: sciomc
-description: Orchestrate parallel scientist agents for comprehensive analysis with AUTO mode
+description: "Scientific/data-analysis pipeline: parallel scientist agents decompose a research goal into investigations, run them concurrently, and synthesize findings. Use for data-driven research questions, not generic coding tasks."
 argument-hint: <research goal>
 level: 4
 ---

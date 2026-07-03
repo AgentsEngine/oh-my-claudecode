@@ -1,6 +1,7 @@
 ---
 name: omc-setup
 description: Install or refresh oh-my-claudecode for plugin, npm, and local-dev setups from the canonical setup flow
+argument-hint: "[plugin|npm|local-dev]"
 level: 2
 ---
 

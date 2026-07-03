@@ -1,6 +1,7 @@
 ---
 name: self-improve
 description: Autonomous evolutionary code improvement engine with tournament selection
+argument-hint: "<target directory> [--generations N]"
 level: 4
 ---
 

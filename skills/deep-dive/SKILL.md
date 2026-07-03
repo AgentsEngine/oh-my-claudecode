@@ -1,6 +1,6 @@
 ---
 name: deep-dive
-description: "2-stage pipeline: trace (causal investigation) -> deep-interview (requirements crystallization) with 3-point injection"
+description: "Investigate-then-design pipeline: trace (causal investigation) followed by deep-interview (requirements crystallization). Distinct from deep-interview: deep-dive traces WHY first, then interviews; deep-interview skips tracing and goes straight to questions."
 argument-hint: "<problem or exploration target>"
 triggers:
   - "deep dive"

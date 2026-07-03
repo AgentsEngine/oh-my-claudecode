@@ -1,6 +1,6 @@
 ---
 name: ralplan
-description: Consensus planning entrypoint that auto-gates vague ralph/autopilot/team requests before execution
+description: Shortcut for `plan --consensus` — Planner/Architect/Critic loop with RALPLAN-DR deliberation. Auto-gates vague ralph/autopilot/team requests before execution.
 argument-hint: "[--interactive] [--deliberate] [--architect codex] [--critic codex] <task description>"
 level: 4
 ---
